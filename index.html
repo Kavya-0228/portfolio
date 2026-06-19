@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavya K – Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">KK</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#" data-page="home" class="active">Home</a></li>
+    <li><a href="#" data-page="about">About</a></li>
+    <li><a href="resume.html" target="_blank">Resume</a></li>
+    <li><a href="#" data-page="projects">Projects</a></li>
+    <li><a href="#" data-page="contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section class="page active" id="home">
+  <div class="hero">
+    <div class="hero-img-wrap">
+      <img src="portfolio.jpg.jpeg" alt="Kavya K" />
+    </div>
+    <div>
+      <p class="role">Computer Science Engineering Student</p>
+      <h1><span>Kavya K</span></h1>
+    </div>
+    <p class="tagline">Passionate about building scalable web applications and solving real-world problems</p>
+    <div class="btn-group">
+      <button class="btn btn-primary" onclick="showPage('projects')">View Projects</button>
+      <button class="btn btn-outline" onclick="showPage('contact')">Contact Me</button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="page" id="about">
+  <div class="section-wrap">
+    <div class="about-top">
+      <img src="portfolio.jpg.jpeg" alt="Kavya K" class="about-img" />
+      <div class="about-right">
+        <h2><span>About Me</span></h2>
+        <p class="subtitle">Computer Science Engineering Student</p>
+        <p class="about-bio">I am Kavya K, a Computer Science Engineering student with a strong interest in full stack development, problem solving, and building real-time applications. I enjoy working with modern technologies like React, Node.js, and cloud platforms to create efficient and scalable solutions.</p>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <h3 class="section-title"><span>Education</span></h3>
+    <div class="edu-list">
+      <div class="edu-card">
+        <div class="edu-info">
+          <h4>B.E – Computer Science Engineering</h4>
+          <p>Sri Eshwar College of Engineering</p>
+        </div>
+        <span class="edu-score">CGPA 8.20</span>
+      </div>
+      <div class="edu-card">
+        <div class="edu-info">
+          <h4>HSC (12th Grade)</h4>
+          <p>Higher Secondary Certificate</p>
+        </div>
+        <span class="edu-score">90.6%</span>
+      </div>
+      <div class="edu-card">
+        <div class="edu-info">
+          <h4>SSLC (10th Grade)</h4>
+          <p>Secondary School Leaving Certificate</p>
+        </div>
+        <span class="edu-score">97.1%</span>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <h3 class="section-title"><span>Skills</span></h3>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h4>Programming</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">C</span>
+          <span class="skill-tag">C++</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Java</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Web</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Database</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">MongoDB</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Concepts</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">OOP</span>
+          <span class="skill-tag">Data Structures</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Tools</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">Canva</span>
+          <span class="skill-tag">Figma</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="page" id="projects">
+  <div class="projects-wrap">
+    <div class="projects-header">
+      <h2><span>My Projects</span></h2>
+      <p>A selection of things I've built</p>
+    </div>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-img-wrap"><img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=600&q=80" alt="Attendance Management" /></div>
+      <div class="project-body">
+        <h3>Attendance Management System</h3>
+        <p>A web-based system to track and manage student attendance efficiently with real-time updates and reporting.</p>
+        <a href="https://github.com/Kavya-0228/Attendance_Management_System" target="_blank" class="btn-github">⭐ GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img-wrap"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80" alt="Hospital Management" /></div>
+      <div class="project-body">
+        <h3>Hospital Management System</h3>
+        <p>A comprehensive system to manage hospital operations including patient records, appointments, and billing.</p>
+        <a href="https://github.com/Kavya-0228/Hospital-Management-System" target="_blank" class="btn-github">⭐ GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img-wrap"><img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=600&q=80" alt="Job Portal" /></div>
+      <div class="project-body">
+        <h3>Job Portal</h3>
+        <p>A full-stack job portal connecting employers and job seekers with listings, applications, and profile management.</p>
+        <a href="https://github.com/Kavya-0228/job-portal" target="_blank" class="btn-github">⭐ GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img-wrap"><img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80" alt="Emotion Aware Classroom" /></div>
+      <div class="project-body">
+        <h3>Emotion Aware Smart Classroom</h3>
+        <p>AI-based system using TensorFlow and FastAPI to detect student emotions in real-time and adapt teaching strategies accordingly.</p>
+      </div>
+    </div>
+
+  </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="contact">
+  <div class="contact-wrap">
+    <h2><span>Contact Me</span></h2>
+    <p class="subtitle">Have a question or want to work together? Drop a message!</p>
+    <form id="contactForm" novalidate>
+      <div class="form-group">
+        <label for="cName">Name</label>
+        <input type="text" id="cName" placeholder="Your name" />
+        <span class="form-error">Please enter your name.</span>
+      </div>
+      <div class="form-group">
+        <label for="cEmail">Email</label>
+        <input type="email" id="cEmail" placeholder="your@email.com" />
+        <span class="form-error">Please enter a valid email address.</span>
+      </div>
+      <div class="form-group">
+        <label for="cMsg">Message</label>
+        <textarea id="cMsg" placeholder="Your message..."></textarea>
+        <span class="form-error">Please enter a message.</span>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+      <div class="success-msg" id="successMsg">✓ Message sent successfully! I'll get back to you soon.</div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p style="font-size:12px;color:var(--text-muted);letter-spacing:0.5px">KAVYA K — PORTFOLIO</p>
+  <div class="footer-icons">
+    <a href="https://www.linkedin.com/in/kavya-k-787699333" target="_blank" title="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+    </a>
+    <a href="mailto:kavya@email.com" title="Email">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+    </a>
+    <a href="https://github.com/Kavya-0228" target="_blank" title="GitHub">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+    </a>
+  </div>
+  <p>© 2026 Kavya K. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
